@@ -1,0 +1,15 @@
+# Obsidian 개인 설정 (공유 원하면 이 줄 삭제)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.trash/
+# 비밀값
+.env
+.env.*
+# 공통
+.DS_Store
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+dist/
+build/
